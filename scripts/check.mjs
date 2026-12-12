@@ -32,7 +32,7 @@ export function check(directory = root) {
     'Missing public access or privacy information');
   for (const [name, bytes] of files) {
     if (name === icon) continue;
-    assert(!/-----BEGIN .*PRIVATE KEY-----|\bBearer\s+\S+|\b(?:client[_-]?id|client_secret|access_token|refresh_token|password|api_key)["']?\s*[:=]\s*\S+|offline_access|review_subject_hashes|\/review\//i.test(bytes.toString()),
+    assert(!/-----BEGIN .*PRIVATE KEY-----|\bBearer\s+\S+|\b(?:client[_-]?id|client_secret|access_token|refresh_token|password|api_key)["']?\s*[:=]\s*\S+|offline_access|\breview[_-]|\/review\//i.test(bytes.toString()),
       'Private settings or credentials in ' + name);
   }
 }

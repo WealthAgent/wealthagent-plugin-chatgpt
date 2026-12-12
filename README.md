@@ -1,25 +1,26 @@
 # WealthAgent for ChatGPT and Codex
 
-See the [usage guide](chatgpt/README.md) for eligibility, data sharing and
-examples. The public Agent Plugins source includes the ChatGPT listing, shared Codex workflows and a remote endpoint. The publisher adds the required sign-in and review settings when building the directory upload. This folder alone is not a submission ZIP.
+Ask ChatGPT or Codex about your saved Canadian retirement plans. You can
+review a forecast year by year, compare two saved scenarios or check whether
+your last stress test reflects your current plan.
 
-## Validate the public files
+> In which years does my spending exceed my income, and how does my plan
+> cover the difference?
 
-Use Node.js 26.8.2 and Task 3.53.1. Run `task verify` in this repository.
-The tests run offline without an account, network services or an adjacent
-checkout. The publisher manages authentication, submission and review
-separately. Keep those materials out of this repository.
+To get started, open **Manage account → Connections** in WealthAgent.
+Choose **ChatGPT** or **Codex** and review the permissions. Each app has
+its own switch. If an app is missing, it’s unavailable for your account.
 
-## Refresh the workflows
+## Access and privacy
 
-The MCP server owns the seven skills and the tool reference. Review the
-eight Markdown files before updating the export SHA-256 in `scripts/skills.mjs`.
-Import only the reviewed export. Keep changes out of generated files.
+You need WealthAgent Plus or Premium and must be of legal age in Canada
+outside Quebec. For shared plans, both you and the plan owner must
+enable the same app.
 
-```sh
-task skills:sync -- /absolute/path/to/mcp-skills.json
-task skills:check -- /absolute/path/to/mcp-skills.json
-task verify
-```
+When connected, the app can receive display names and financial details
+from your current and future plans, including eligible shared plans.
+Access is read-only. Forecasts are estimates based on your saved assumptions.
+
+[ChatGPT and Codex connection guide](chatgpt/README.md) · [Support](https://wealthagent.ca/contact/) · [Privacy](https://wealthagent.ca/privacy-policy/) · [Terms](https://wealthagent.ca/terms-of-service/)
 
 Copyright WealthAgent Inc. All rights reserved. The files and brand assets are proprietary.

@@ -5,10 +5,10 @@ tasks:
     cmds: [task --list]
     silent: true
   skills:sync:
-    desc: Import reviewed skills (pass -- /absolute/path/to/mcp-skills.json)
+    desc: Import workflows from a matching JSON export
     cmds: ['node scripts/skills.mjs sync {{.CLI_ARGS}}']
   skills:check:
-    desc: Check the reviewed skills and optional supplied export
+    desc: Check workflow integrity and optionally compare a JSON export
     cmds: ['node scripts/skills.mjs check {{.CLI_ARGS}}']
   chatgpt:check:
     desc: Validate public ChatGPT and Codex files offline
