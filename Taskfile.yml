@@ -1,0 +1,23 @@
+version: '3'
+
+tasks:
+  default:
+    cmds: [task --list]
+    silent: true
+  skills:sync:
+    desc: Import reviewed skills (pass -- /absolute/path/to/mcp-skills.json)
+    cmds: ['node scripts/skills.mjs sync {{.CLI_ARGS}}']
+  skills:check:
+    desc: Check the reviewed skills and optional supplied export
+    cmds: ['node scripts/skills.mjs check {{.CLI_ARGS}}']
+  chatgpt:check:
+    desc: Validate public ChatGPT and Codex files offline
+    cmds: [node scripts/check.mjs]
+  test:
+    desc: Test file boundaries and validation
+    cmds: [node --test tests/*.test.mjs]
+  verify:
+    desc: Run public source checks and tests
+    cmds:
+      - task: chatgpt:check
+      - task: test
