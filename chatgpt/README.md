@@ -41,4 +41,4 @@ recommendations, start stress tests or process payments. Forecasts use saved
 assumptions and are estimates. WealthAgent provides self-directed retirement
 modelling software and does not provide financial, investment, tax or legal advice.
 
-[Privacy](https://wealthagent.ca/privacy-policy/) · [Terms](https://wealthagent.ca/terms-of-service/) · [Support](https://wealthagent.ca/contact/)
+[Privacy](https://wealthagent.ca/privacy-policy/) · [Terms](https://wealthagent.ca/terms-of-service/) · [Support](https://wealthagent.ca/en-ca/contact/)

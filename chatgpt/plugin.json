@@ -5,9 +5,9 @@
   "description": "Read authorized WealthAgent retirement plans and calculate forecasts from saved settings.",
   "author": {
     "name": "WealthAgent Inc.",
-    "url": "https://wealthagent.ca/"
+    "url": "https://wealthagent.ca/en-ca/"
   },
-  "homepage": "https://wealthagent.ca/",
+  "homepage": "https://wealthagent.ca/en-ca/",
   "keywords": [
     "retirement",
     "Canada",
@@ -29,8 +29,8 @@
           "Summarize the next five years of cash flow for my retirement plan.",
           "Compare my retirement plan with one of its saved scenarios."
         ],
-        "websiteURL": "https://wealthagent.ca/",
-        "supportURL": "https://wealthagent.ca/contact/",
+        "websiteURL": "https://wealthagent.ca/en-ca/",
+        "supportURL": "https://wealthagent.ca/en-ca/contact/",
         "privacyPolicyURL": "https://wealthagent.ca/privacy-policy/",
         "termsOfServiceURL": "https://wealthagent.ca/terms-of-service/",
         "logo": "./assets/wealthagent-icon.png",
