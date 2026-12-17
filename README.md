@@ -13,8 +13,7 @@ its own switch. If an app is missing, it’s unavailable for your account.
 
 ## Access and privacy
 
-You need WealthAgent Plus or Premium and must be of legal age in Canada
-outside Quebec. For shared plans, both you and the plan owner must
+You need WealthAgent Plus or Premium and must be of legal age in Canada. For shared plans, both you and the plan owner must
 enable the same app.
 
 When connected, the app can receive display names and financial details

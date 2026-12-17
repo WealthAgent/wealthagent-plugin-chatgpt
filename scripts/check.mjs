@@ -27,7 +27,7 @@ export function check(directory = root) {
   assert.equal(extension.interface.privacyPolicyURL, 'https://wealthagent.ca/privacy-policy/');
   assert.equal(extension.interface.supportURL, 'https://wealthagent.ca/en-ca/contact/');
   const text = files.get('README.md').toString('utf8').replace(/\s+/g, ' ');
-  assert([endpoint, 'Plus', 'Premium', 'outside Quebec', 'Connections', 'read-only',
+  assert([endpoint, 'Plus', 'Premium', 'legal age in Canada.', 'Connections', 'read-only',
     'https://wealthagent.ca/privacy-policy/', 'https://wealthagent.ca/en-ca/contact/'].every(term => text.includes(term)),
     'Missing public access or privacy information');
   for (const [name, bytes] of files) {
