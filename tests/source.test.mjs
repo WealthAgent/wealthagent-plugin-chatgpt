@@ -18,6 +18,7 @@ test('checks listing prompts, descriptions and public links', () => {
     { defaultPrompt: ['One', 'Two', 'Three', 'Four'] }, { defaultPrompt: ['Line\nbreak'] },
     { defaultPrompt: ['List plans', ' List  plans '] }, { defaultPrompt: ['x'.repeat(129)] },
     { shortDescription: 'x'.repeat(31) }, { longDescription: ' ' }, { termsOfServiceURL: undefined },
+    { websiteURL: 'https://wealthagent.ca/' }, { supportURL: 'https://wealthagent.ca/contact/' },
     { websiteURL: 'https://example.invalid/' }, { category: '' }, { developerName: '' },
   ]) {
     extension.interface = { ...listing, ...change };

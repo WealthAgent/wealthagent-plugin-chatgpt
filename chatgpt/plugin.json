@@ -5,9 +5,9 @@
   "description": "Read authorized WealthAgent retirement plans and calculate forecasts from saved settings.",
   "author": {
     "name": "WealthAgent Inc.",
-    "url": "https://wealthagent.ca/"
+    "url": "https://wealthagent.ca/en-ca/"
   },
-  "homepage": "https://wealthagent.ca/",
+  "homepage": "https://wealthagent.ca/en-ca/",
   "keywords": [
     "retirement",
     "Canada",
@@ -21,7 +21,7 @@
       "interface": {
         "displayName": "WealthAgent",
         "shortDescription": "Retirement plan insights",
-        "longDescription": "Connect your existing WealthAgent account to review your retirement plans in ChatGPT. Read authorized plan details, explain cash flow and tax projections, calculate forecasts from saved settings, compare saved scenarios, and review saved results. Available tools depend on your account access.\n\nAccess is read-only: the plugin cannot change plans, create scenarios, generate recommendations, run new stress tests, or process payments. Enable ChatGPT in WealthAgent under Manage account → Connections. Shared plans also require their owner to enable the same application.\n\nThe connection shares display names and structured financial information with ChatGPT under its own data practices. Modelling results reflect saved assumptions and are not guarantees. WealthAgent does not provide financial, investment, tax or legal advice. Requires WealthAgent Plus or Premium. Available to individuals of legal age in Canada outside Quebec.",
+        "longDescription": "Connect your existing WealthAgent account to review your retirement plans in ChatGPT. Read authorized plan details, explain cash flow and tax projections, calculate forecasts from saved settings, compare saved scenarios, and review saved results. Available tools depend on your account access.\n\nAccess is read-only: the plugin cannot change plans, create scenarios, generate recommendations, run new stress tests, or process payments. Enable ChatGPT in WealthAgent under Manage account → Connections. Shared plans also require their owner to enable the same application.\n\nThe connection shares display names and structured financial information with ChatGPT under its own data practices. Modelling results reflect saved assumptions and are not guarantees. WealthAgent does not provide financial, investment, tax or legal advice. Requires WealthAgent Plus or Premium. Available to individuals of legal age in Canada.",
         "developerName": "WealthAgent Inc.",
         "category": "Finance",
         "defaultPrompt": [
@@ -29,8 +29,8 @@
           "Summarize the next five years of cash flow for my retirement plan.",
           "Compare my retirement plan with one of its saved scenarios."
         ],
-        "websiteURL": "https://wealthagent.ca/",
-        "supportURL": "https://wealthagent.ca/contact/",
+        "websiteURL": "https://wealthagent.ca/en-ca/",
+        "supportURL": "https://wealthagent.ca/en-ca/contact/",
         "privacyPolicyURL": "https://wealthagent.ca/privacy-policy/",
         "termsOfServiceURL": "https://wealthagent.ca/terms-of-service/",
         "logo": "./assets/wealthagent-icon.png",

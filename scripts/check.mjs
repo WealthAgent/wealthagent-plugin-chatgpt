@@ -11,9 +11,9 @@ function checkListing(listing) {
   assert.equal(listing.category, 'Finance');
   assert.equal(listing.logo, './' + icon);
   assert.equal(listing.composerIcon, './' + icon);
-  assert.equal(listing.websiteURL, 'https://wealthagent.ca/');
+  assert.equal(listing.websiteURL, 'https://wealthagent.ca/en-ca/');
   assert.equal(listing.privacyPolicyURL, 'https://wealthagent.ca/privacy-policy/');
-  assert.equal(listing.supportURL, 'https://wealthagent.ca/contact/');
+  assert.equal(listing.supportURL, 'https://wealthagent.ca/en-ca/contact/');
   assert.equal(listing.termsOfServiceURL, 'https://wealthagent.ca/terms-of-service/');
   for (const [field, limit] of [['shortDescription', 30], ['longDescription', 4000]]) {
     const value = listing[field];
@@ -47,8 +47,8 @@ export function check(directory = root) {
   assert.deepEqual(Object.keys(extension), ['interface'], 'Only the public listing belongs here');
   checkListing(extension.interface);
   const text = files.get('README.md').toString('utf8').replace(/\s+/g, ' ');
-  assert([endpoint, 'Plus', 'Premium', 'outside Quebec', 'Connections', 'read-only',
-    'https://wealthagent.ca/privacy-policy/', 'https://wealthagent.ca/contact/'].every(term => text.includes(term)),
+  assert([endpoint, 'Plus', 'Premium', 'legal age in Canada.', 'Connections', 'read-only',
+    'https://wealthagent.ca/privacy-policy/', 'https://wealthagent.ca/en-ca/contact/'].every(term => text.includes(term)),
     'Missing public access or privacy information');
   for (const [name, bytes] of files) {
     if (name === icon) continue;

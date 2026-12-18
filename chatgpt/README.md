@@ -7,8 +7,7 @@ tools depend on your account and plan permissions.
 
 ## Connect
 
-You need WealthAgent Plus or Premium and must be of legal age in Canada
-outside Quebec. Premium also includes saved recommendations and scenario
+You need WealthAgent Plus or Premium and must be of legal age in Canada. Premium also includes saved recommendations and scenario
 changes. Your AI provider's terms and charges may apply.
 
 1. In WealthAgent, open **Manage account → Connections**. Read the disclosure
@@ -41,4 +40,4 @@ recommendations, start stress tests or process payments. Forecasts use saved
 assumptions and are estimates. WealthAgent provides self-directed retirement
 modelling software and does not provide financial, investment, tax or legal advice.
 
-[Privacy](https://wealthagent.ca/privacy-policy/) · [Terms](https://wealthagent.ca/terms-of-service/) · [Support](https://wealthagent.ca/contact/)
+[Privacy](https://wealthagent.ca/privacy-policy/) · [Terms](https://wealthagent.ca/terms-of-service/) · [Support](https://wealthagent.ca/en-ca/contact/)
