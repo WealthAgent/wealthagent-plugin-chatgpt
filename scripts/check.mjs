@@ -5,6 +5,30 @@ const endpoint = 'https://mcp.wealthagent.ca';
 const icon = 'assets/wealthagent-icon.png';
 const inventory = ['plugin.json', 'mcp.json', 'README.md', icon, ...skills].sort();
 
+function checkListing(listing) {
+  assert.equal(listing.displayName, 'WealthAgent');
+  assert.equal(listing.developerName, 'WealthAgent Inc.');
+  assert.equal(listing.category, 'Finance');
+  assert.equal(listing.logo, './' + icon);
+  assert.equal(listing.composerIcon, './' + icon);
+  assert.equal(listing.websiteURL, 'https://wealthagent.ca/en-ca/');
+  assert.equal(listing.privacyPolicyURL, 'https://wealthagent.ca/privacy-policy/');
+  assert.equal(listing.supportURL, 'https://wealthagent.ca/en-ca/contact/');
+  assert.equal(listing.termsOfServiceURL, 'https://wealthagent.ca/terms-of-service/');
+  for (const [field, limit] of [['shortDescription', 30], ['longDescription', 4000]]) {
+    const value = listing[field];
+    assert(typeof value === 'string' && value.trim() && value.length <= limit, 'Invalid ' + field);
+  }
+  const prompts = listing.defaultPrompt;
+  assert(Array.isArray(prompts) && prompts.length >= 1 && prompts.length <= 3, 'Expected one to three prompts');
+  const normalized = prompts.map(prompt => {
+    assert(typeof prompt === 'string' && prompt.trim() && prompt.length <= 128 && !/[\r\n]/.test(prompt),
+      'Expected a single-line prompt of at most 128 characters');
+    return prompt.trim().replace(/\s+/g, ' ');
+  });
+  assert.equal(new Set(normalized).size, prompts.length, 'Duplicate prompts');
+}
+
 export function check(directory = root) {
   const files = readFiles(directory, inventory);
   assert.deepEqual([...files.keys()].sort(), inventory, 'Incomplete source');
@@ -21,11 +45,7 @@ export function check(directory = root) {
   assert.deepEqual(Object.keys(plugin.extensions), ['com.openai']);
   const extension = plugin.extensions['com.openai'];
   assert.deepEqual(Object.keys(extension), ['interface'], 'Only the public listing belongs here');
-  assert.equal(extension.interface.displayName, 'WealthAgent');
-  assert.equal(extension.interface.logo, './' + icon);
-  assert.equal(extension.interface.composerIcon, './' + icon);
-  assert.equal(extension.interface.privacyPolicyURL, 'https://wealthagent.ca/privacy-policy/');
-  assert.equal(extension.interface.supportURL, 'https://wealthagent.ca/en-ca/contact/');
+  checkListing(extension.interface);
   const text = files.get('README.md').toString('utf8').replace(/\s+/g, ' ');
   assert([endpoint, 'Plus', 'Premium', 'legal age in Canada.', 'Connections', 'read-only',
     'https://wealthagent.ca/privacy-policy/', 'https://wealthagent.ca/en-ca/contact/'].every(term => text.includes(term)),
